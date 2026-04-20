@@ -3,8 +3,6 @@
 <!-- Typing SVG -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=hey%2C+i'm+Kelvin+%F0%9F%91%8B;student+%2B+dev+%2B+AI+whisperer;building+things+one+bug+at+a+time)](https://git.io/typing-svg)
 
-<img src="https://avatars.githubusercontent.com/u/89340882?v=5" width="130" style="border-radius: 50%;" alt="Kelvin Marcelino"/>
-
 ### Kelvin Marcelino · `marcelinokelvin`
 **📍 Jakarta, Indonesia · 🎓 Bina Nusantara University**
 
@@ -68,9 +66,10 @@ kelvin = {
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-marcelinokelvin-181717?style=for-the-badge&logo=github)](https://github.com/marcelinokelvin)
+[![Instagram](https://img.shields.io/badge/Instagram-@marcelinokelvin-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/marcelinokelvin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-marcelinokelvin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/marcelinokelvin)
 
 </div>
-
 <!---
 marcelinokelvin/marcelinokelvin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
